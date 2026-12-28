@@ -1,0 +1,9 @@
+displayName = Terraria Gods: Chaos & Cosmos Music
+author = Nexus & Hellfire Abyss Team
+version = 1.2.0.3
+
+ClientSideOnly = true
+
+ModReference = TerrariaGodsMod
+
+sortAfter = TerrariaGodsMod
